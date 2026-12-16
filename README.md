@@ -72,7 +72,7 @@ The sample is 24 pages; the complete planner is **73 pages** — every week of 2
 
 ### 30% off with `FIRST30`
 
-At checkout on any paid item, enter the code **`FIRST30`** — 30% off, no minimum, no expiry, works on the bundle too (bundle at 30% off is about $12.59). Gumroad applies it on the payment screen under *“Add discount code”*.
+At checkout on any paid item, enter the code **`FIRST30`** — 30% off, works on the bundle too (bundle at 30% off is about $12.59). Enter it in the discount code field on the payment screen.
 
 ## Why this planner
 
